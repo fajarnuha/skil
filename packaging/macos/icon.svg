@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4C7BFF"/>
+      <stop offset="1" stop-color="#1F43B8"/>
+    </linearGradient>
+  </defs>
+  <!-- Apple's icon grid: an 824 pt tile centered on a 1024 pt canvas. -->
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#tile)"/>
+  <!-- An S made of two hooks that hold on to each other, like a skill and its link. -->
+  <g fill="none" stroke-width="92" stroke-linecap="round">
+    <path stroke="#A9C0FF" d="M340 698H580a93 93 0 0 0 93-93a93 93 0 0 0-93-93H512"/>
+    <path stroke="#FFFFFF" d="M684 326H444a93 93 0 0 0-93 93a93 93 0 0 0 93 93H512"/>
+  </g>
+</svg>

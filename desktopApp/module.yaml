@@ -1,0 +1,12 @@
+product: jvm/app
+
+dependencies:
+  - //shared
+  - $compose.ui
+  - $compose.preview
+  - $libs.kotlinx.coroutines.swing
+
+settings:
+  compose: enabled
+  jvm:
+    mainClass: com.fajarnuha.skil.MainKt
