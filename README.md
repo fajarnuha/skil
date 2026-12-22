@@ -65,21 +65,17 @@ scripts/bump.sh 1.5.0    # exactly this version
 The tag is the only place the version is stored. The app reads it from its launcher and shows it at the bottom of the
 sidebar. The first release is 1.0.0, because macOS packages can't have a major version of 0.
 
-To sign and notarize releases, add these repository secrets. Without them the app is signed ad hoc.
-
-| Secret | Value |
-|---|---|
-| `MACOS_CERTIFICATE` | Developer ID Application certificate with its key, as a base64 encoded .p12 |
-| `MACOS_CERTIFICATE_PASSWORD` | Password of the .p12 |
-| `APPLE_ID` | Apple Account email |
-| `APPLE_TEAM_ID` | Team ID |
-| `APPLE_APP_PASSWORD` | App-specific password for that account |
+Releases are signed ad hoc until the repository has an Apple certificate, see [Signing and notarization](./docs/notarization.md).
 
 To build a disk image locally, run `scripts/package-macos.sh 1.0.0`. It ends up in `build/dist`. The script removes unused
 code with R8, links a Java runtime with only the modules the app needs, and keeps only this Mac's Skiko library. After
 changing dependencies, check the result with `scripts/smoke-test-macos.sh build/package/arm64/Skil.app`.
 
 The icon is [icon.svg](./packaging/macos/icon.svg). Run `packaging/macos/make-icon.sh` after changing it.
+
+## License
+
+Skil is licensed under the [Apache License 2.0](./LICENSE).
 
 ---
 
